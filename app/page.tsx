@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+import { StudyPrototype } from "@/src/components/StudyPrototype";
 
 export default function Home() {
-  redirect("/high");
+  return <StudyPrototype />;
 }

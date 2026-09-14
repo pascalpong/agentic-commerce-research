@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Agentic Commerce Thesis Prototype",
-  description: "Research-study prototype for adjustable autonomy in agentic commerce."
+  title: "ReChoice — AI Shopping Decision Study",
+  description: "Research prototype studying how AI-presented set size affects shopping decisions.",
+  icons: { icon: "/favicon.svg" },
 };
 
 export default function RootLayout({
