@@ -1,0 +1,534 @@
+{
+  "participantId": "P-MU51B8L1-Y4QN",
+  "participantName": "pascal 3",
+  "completedAt": "2026-09-17T04:54:15.519Z",
+  "design": {
+    "involvement": "within-subjects",
+    "agencyLevel": "participant-chosen",
+    "tierOrder": [
+      "high",
+      "low",
+      "medium"
+    ],
+    "setSize": 4,
+    "scenarioCount": 3
+  },
+  "scenarios": [
+    {
+      "tier": "high",
+      "order": 1,
+      "firstChosenLevel": "L3",
+      "finalLevel": "L3",
+      "levelChanges": [
+        {
+          "level": "L3",
+          "source": "chosen",
+          "atMs": 19256
+        }
+      ],
+      "assistantRun": true,
+      "profile": {
+        "budget": 20000,
+        "priority": "value",
+        "condition": "A",
+        "familiarity": 5,
+        "searchTendency": 1
+      },
+      "mandate": null,
+      "shown": [
+        "hi-phone-14p",
+        "hi-tablet-m2",
+        "hi-orion-mini",
+        "hi-quill-air"
+      ],
+      "agentSelected": "hi-orion-mini",
+      "decision": {
+        "outcome": "accepted",
+        "productId": "hi-orion-mini",
+        "route": "approved_after_change",
+        "atMs": 1043342
+      },
+      "purchasedIds": [
+        "hi-orion-mini"
+      ],
+      "cart": [
+        "hi-orion-mini"
+      ],
+      "boughtOutsideShortlist": false,
+      "responses": {
+        "ctrl_decided": 2,
+        "ctrl_influence": 4,
+        "ctrl_change": 3,
+        "risk_financial": 2,
+        "risk_performance": 2,
+        "risk_privacy": 4,
+        "risk_hassle": 3,
+        "inv_important": 4,
+        "inv_matters": 3,
+        "inv_care": 6,
+        "inv_relevant": 4
+      },
+      "endedAtMs": 1065040
+    },
+    {
+      "tier": "low",
+      "order": 2,
+      "firstChosenLevel": "L4",
+      "finalLevel": "L4",
+      "levelChanges": [
+        {
+          "level": "L4",
+          "source": "chosen",
+          "atMs": 1068858
+        }
+      ],
+      "assistantRun": true,
+      "profile": {
+        "budget": 700,
+        "priority": "balanced",
+        "condition": "C",
+        "familiarity": 3,
+        "searchTendency": 3
+      },
+      "mandate": {
+        "maxPrice": 700,
+        "minCondition": "C",
+        "minSellerRating": 4.5,
+        "requireProtection": true
+      },
+      "shown": [
+        "lo-cable-braid",
+        "lo-charger-gan",
+        "lo-cable-coil",
+        "lo-bank-5k"
+      ],
+      "agentSelected": "lo-cable-braid",
+      "decision": {
+        "outcome": "accepted",
+        "productId": "lo-cable-braid",
+        "route": "kept",
+        "atMs": 1078672
+      },
+      "purchasedIds": [
+        "lo-cable-braid"
+      ],
+      "cart": [
+        "lo-cable-braid"
+      ],
+      "boughtOutsideShortlist": false,
+      "responses": {
+        "ctrl_decided": 6,
+        "ctrl_influence": 5,
+        "ctrl_change": 5,
+        "risk_financial": 6,
+        "risk_performance": 5,
+        "risk_privacy": 6,
+        "risk_hassle": 5,
+        "inv_important": 5,
+        "inv_matters": 6,
+        "inv_care": 6,
+        "inv_relevant": 5
+      },
+      "endedAtMs": 1174090
+    },
+    {
+      "tier": "medium",
+      "order": 3,
+      "firstChosenLevel": "L2",
+      "finalLevel": "L2",
+      "levelChanges": [
+        {
+          "level": "L2",
+          "source": "chosen",
+          "atMs": 1177691
+        }
+      ],
+      "assistantRun": true,
+      "profile": {
+        "budget": 3000,
+        "priority": "balanced",
+        "condition": "C",
+        "familiarity": 3,
+        "searchTendency": 3
+      },
+      "mandate": null,
+      "shown": [
+        "md-aurora-pro-2",
+        "md-quietbud-s4",
+        "md-corebeat-t5",
+        "md-aria-nest-2"
+      ],
+      "agentSelected": null,
+      "decision": {
+        "outcome": "accepted",
+        "productId": "md-quietbud-s4",
+        "route": "bought",
+        "atMs": 1189024
+      },
+      "purchasedIds": [
+        "md-quietbud-s4"
+      ],
+      "cart": [
+        "md-quietbud-s4"
+      ],
+      "boughtOutsideShortlist": false,
+      "responses": {
+        "ctrl_decided": 6,
+        "ctrl_influence": 6,
+        "ctrl_change": 7,
+        "risk_financial": 5,
+        "risk_performance": 6,
+        "risk_privacy": 5,
+        "risk_hassle": 6,
+        "inv_important": 5,
+        "inv_matters": 6,
+        "inv_care": 4,
+        "inv_relevant": 6
+      },
+      "endedAtMs": 1205190
+    }
+  ],
+  "finalResponses": {
+    "conv_time": 7,
+    "conv_effort": 6,
+    "conv_easy": 7,
+    "trust_competence": 6,
+    "trust_benevolence": 7,
+    "trust_integrity": 6,
+    "pi_similar": 6,
+    "pi_likely": 6,
+    "pi_recommend": 7,
+    "mc_without_asking": 6,
+    "mc_approved_order": 6
+  },
+  "events": [
+    {
+      "kind": "session_start",
+      "at": 3875,
+      "level": null,
+      "tier": "high",
+      "detail": "pascal 3"
+    },
+    {
+      "kind": "scenario_start",
+      "at": 3875,
+      "level": null,
+      "tier": "high",
+      "detail": "high (task 1 of 3)"
+    },
+    {
+      "kind": "browse_view",
+      "at": 3875,
+      "level": null,
+      "tier": "high",
+      "detail": "18 listings"
+    },
+    {
+      "kind": "assistant_open",
+      "at": 3875,
+      "level": null,
+      "tier": "high",
+      "detail": "opened with the store"
+    },
+    {
+      "kind": "level_chosen",
+      "at": 19256,
+      "level": "L3",
+      "tier": "high",
+      "detail": "L3"
+    },
+    {
+      "kind": "preferences_complete",
+      "at": 38041,
+      "level": "L3",
+      "tier": "high",
+      "detail": "budget 20000 · value · grade A"
+    },
+    {
+      "kind": "assistant_run",
+      "at": 39153,
+      "level": "L3",
+      "tier": "high",
+      "detail": "4 of 18 shortlisted"
+    },
+    {
+      "kind": "results_view",
+      "at": 39153,
+      "level": "L3",
+      "tier": "high",
+      "detail": "4 listings shown"
+    },
+    {
+      "kind": "preferences_complete",
+      "at": 63258,
+      "level": "L3",
+      "tier": "high",
+      "detail": "budget 20000 · value · grade C"
+    },
+    {
+      "kind": "assistant_run",
+      "at": 64360,
+      "level": "L3",
+      "tier": "high",
+      "detail": "4 of 18 shortlisted"
+    },
+    {
+      "kind": "results_view",
+      "at": 64360,
+      "level": "L3",
+      "tier": "high",
+      "detail": "4 listings shown"
+    },
+    {
+      "kind": "assistant_open",
+      "at": 1017058,
+      "level": "L3",
+      "tier": "high"
+    },
+    {
+      "kind": "preferences_complete",
+      "at": 1025875,
+      "level": "L3",
+      "tier": "high",
+      "detail": "budget 20000 · value · grade A"
+    },
+    {
+      "kind": "assistant_run",
+      "at": 1026978,
+      "level": "L3",
+      "tier": "high",
+      "detail": "4 of 18 shortlisted"
+    },
+    {
+      "kind": "results_view",
+      "at": 1026978,
+      "level": "L3",
+      "tier": "high",
+      "detail": "4 listings shown"
+    },
+    {
+      "kind": "change_selection",
+      "at": 1036024,
+      "level": "L3",
+      "tier": "high",
+      "detail": "hi-orion-mini"
+    },
+    {
+      "kind": "approve_order",
+      "at": 1038841,
+      "level": "L3",
+      "tier": "high",
+      "detail": "hi-orion-mini (after change)"
+    },
+    {
+      "kind": "add_to_cart",
+      "at": 1039543,
+      "level": "L3",
+      "tier": "high",
+      "detail": "hi-orion-mini (approved)"
+    },
+    {
+      "kind": "checkout",
+      "at": 1041841,
+      "level": "L3",
+      "tier": "high",
+      "detail": "hi-orion-mini"
+    },
+    {
+      "kind": "buy",
+      "at": 1043346,
+      "level": "L3",
+      "tier": "high",
+      "detail": "hi-orion-mini"
+    },
+    {
+      "kind": "survey_submit",
+      "at": 1065041,
+      "level": "L3",
+      "tier": "high",
+      "detail": "high (scenario 1)"
+    },
+    {
+      "kind": "scenario_start",
+      "at": 1066258,
+      "level": null,
+      "tier": "low",
+      "detail": "low (task 2 of 3)"
+    },
+    {
+      "kind": "browse_view",
+      "at": 1066258,
+      "level": null,
+      "tier": "low",
+      "detail": "18 listings"
+    },
+    {
+      "kind": "assistant_open",
+      "at": 1066258,
+      "level": null,
+      "tier": "low",
+      "detail": "opened with the store"
+    },
+    {
+      "kind": "level_chosen",
+      "at": 1068858,
+      "level": "L4",
+      "tier": "low",
+      "detail": "L4"
+    },
+    {
+      "kind": "preferences_complete",
+      "at": 1069858,
+      "level": "L4",
+      "tier": "low",
+      "detail": "budget 700 · balanced · grade C"
+    },
+    {
+      "kind": "mandate_set",
+      "at": 1069858,
+      "level": "L4",
+      "tier": "low",
+      "detail": "Spend no more than NT$700 · Condition grade C or better · Seller rated 4.5 or above · Must include a warranty or return window"
+    },
+    {
+      "kind": "assistant_run",
+      "at": 1070960,
+      "level": "L4",
+      "tier": "low",
+      "detail": "4 of 18 shortlisted"
+    },
+    {
+      "kind": "results_view",
+      "at": 1070960,
+      "level": "L4",
+      "tier": "low",
+      "detail": "agent executed inside the mandate"
+    },
+    {
+      "kind": "add_to_cart",
+      "at": 1071463,
+      "level": "L4",
+      "tier": "low",
+      "detail": "lo-cable-braid (agent)"
+    },
+    {
+      "kind": "checkout",
+      "at": 1073062,
+      "level": "L4",
+      "tier": "low",
+      "detail": "lo-cable-braid (agent)"
+    },
+    {
+      "kind": "buy",
+      "at": 1074563,
+      "level": "L4",
+      "tier": "low",
+      "detail": "lo-cable-braid (agent)"
+    },
+    {
+      "kind": "keep_order",
+      "at": 1078672,
+      "level": "L4",
+      "tier": "low",
+      "detail": "lo-cable-braid"
+    },
+    {
+      "kind": "survey_submit",
+      "at": 1174091,
+      "level": "L4",
+      "tier": "low",
+      "detail": "low (scenario 2)"
+    },
+    {
+      "kind": "scenario_start",
+      "at": 1175174,
+      "level": null,
+      "tier": "medium",
+      "detail": "medium (task 3 of 3)"
+    },
+    {
+      "kind": "browse_view",
+      "at": 1175174,
+      "level": null,
+      "tier": "medium",
+      "detail": "18 listings"
+    },
+    {
+      "kind": "assistant_open",
+      "at": 1175174,
+      "level": null,
+      "tier": "medium",
+      "detail": "opened with the store"
+    },
+    {
+      "kind": "level_chosen",
+      "at": 1177691,
+      "level": "L2",
+      "tier": "medium",
+      "detail": "L2"
+    },
+    {
+      "kind": "preferences_complete",
+      "at": 1178590,
+      "level": "L2",
+      "tier": "medium",
+      "detail": "budget 3000 · balanced · grade C"
+    },
+    {
+      "kind": "assistant_run",
+      "at": 1179691,
+      "level": "L2",
+      "tier": "medium",
+      "detail": "4 of 18 shortlisted"
+    },
+    {
+      "kind": "results_view",
+      "at": 1179691,
+      "level": "L2",
+      "tier": "medium",
+      "detail": "4 listings shown"
+    },
+    {
+      "kind": "add_to_cart",
+      "at": 1181958,
+      "level": "L2",
+      "tier": "medium",
+      "detail": "md-quietbud-s4"
+    },
+    {
+      "kind": "cart_view",
+      "at": 1186157,
+      "level": "L2",
+      "tier": "medium",
+      "detail": "1 item(s)"
+    },
+    {
+      "kind": "checkout",
+      "at": 1187523,
+      "level": "L2",
+      "tier": "medium",
+      "detail": "md-quietbud-s4"
+    },
+    {
+      "kind": "buy",
+      "at": 1189025,
+      "level": "L2",
+      "tier": "medium",
+      "detail": "md-quietbud-s4"
+    },
+    {
+      "kind": "survey_submit",
+      "at": 1205191,
+      "level": "L2",
+      "tier": "medium",
+      "detail": "medium (scenario 3)"
+    },
+    {
+      "kind": "final_submit",
+      "at": 1239141,
+      "level": null,
+      "tier": "medium"
+    }
+  ],
+  "submittedAt": "2026-09-17T04:54:15.646Z"
+}

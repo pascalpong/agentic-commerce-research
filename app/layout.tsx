@@ -2,16 +2,15 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ReChoice — AI Shopping Decision Study",
-  description: "Research prototype studying how AI-presented set size affects shopping decisions.",
+  title: "Shop",
+  description:
+    "Research prototype studying how the level of AI agency in a shopping assistant affects perceived convenience, control, risk, trust and purchase response.",
   icons: { icon: "/favicon.svg" },
 };
 
 export default function RootLayout({
-  children
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
       <body>{children}</body>

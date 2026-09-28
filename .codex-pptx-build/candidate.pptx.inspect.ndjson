@@ -1,0 +1,323 @@
+{"kind":"deck","id":"pr/r3u0eg","name":"Deck"}
+{"kind":"layout","layoutId":"ad553ce0-3f6c-4030-9df3-69c31659222c","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"5c1b6e9f-ba6b-46f2-a4cf-41d4ddb1a953","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/3134f4","slide":1,"title":"AI Choice and","textShapes":4}
+{"kind":"shape","id":"sh/58v2pwjq","slide":1,"bbox":[72,86,10,470]}
+{"kind":"textbox","id":"sh/i54juhkf","slide":1,"text":"AI Choice and\nConsumer Control","textPreview":"AI Choice and | Consumer Control","textChars":30,"textLines":2,"bbox":[118,120,900,190]}
+{"kind":"textbox","id":"sh/36d0nm10","slide":1,"text":"How recommendation-set size shapes decision satisfaction","textPreview":"How recommendation-set size shapes decision satisfaction","textChars":56,"textLines":1,"bbox":[122,334,850,52]}
+{"kind":"shape","id":"sh/sb610b2h","slide":1,"bbox":[122,430,386,42]}
+{"kind":"textbox","id":"sh/dcf2tgj2","slide":1,"text":"UPDATED WITH PANG ET AL. (2026)","textPreview":"UPDATED WITH PANG ET AL. (2026)","textChars":31,"textLines":1,"bbox":[134,437,362,28]}
+{"kind":"textbox","id":"sh/q94jy1kb","slide":1,"text":"Research proposal · Used electronics · Taiwan","textPreview":"Research proposal · Used electronics · Taiwan","textChars":45,"textLines":1,"bbox":[122,600,820,34]}
+{"kind":"notes","id":"nt/3134f4","slide":1,"text":"This proposal examines how many options an AI shopping assistant should initially show and how that affects satisfaction with the decision process. A separate extension examines authority to place an order. The initial application is used electronics in Taiwan."}
+{"kind":"slide","id":"sl/ihkn9x","slide":2,"title":"RESEARCH QUESTION","textShapes":11}
+{"kind":"shape","id":"sh/107y5s32","slide":2,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/exwfud4b","slide":2,"text":"RESEARCH QUESTION","textPreview":"RESEARCH QUESTION","textChars":17,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/fy5g3ilw","slide":2,"text":"When does AI narrowing help consumers decide?","textPreview":"When does AI narrowing help consumers decide?","textChars":45,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/svexs3ml","slide":2,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/dwny1836","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"shape","id":"sh/q9wfqd4f","slide":2,"bbox":[72,195,360,190]}
+{"kind":"textbox","id":"sh/ru5gzil0","slide":2,"text":"1 option","textPreview":"1 option","textChars":8,"textLines":1,"bbox":[96,220,312,44]}
+{"kind":"textbox","id":"sh/47uxo3m9","slide":2,"text":"Efficient, but may feel restrictive","textPreview":"Efficient, but may feel restrictive","textChars":35,"textLines":1,"bbox":[96,285,312,72]}
+{"kind":"shape","id":"sh/58nex83u","slide":2,"bbox":[469,195,360,190]}
+{"kind":"textbox","id":"sh/pknil4jm","slide":2,"text":"4 options","textPreview":"4 options","textChars":9,"textLines":1,"bbox":[493,220,312,44]}
+{"kind":"textbox","id":"sh/oje1czi1","slide":2,"text":"A manageable comparison set","textPreview":"A manageable comparison set","textChars":27,"textLines":1,"bbox":[493,285,312,72]}
+{"kind":"shape","id":"sh/ny50ju1w","slide":2,"bbox":[866,195,360,190]}
+{"kind":"textbox","id":"sh/2xcjap0b","slide":2,"text":"12 options","textPreview":"12 options","textChars":10,"textLines":1,"bbox":[890,220,312,44]}
+{"kind":"textbox","id":"sh/1w3ihkjq","slide":2,"text":"More variety, with more effort","textPreview":"More variety, with more effort","textChars":30,"textLines":1,"bbox":[890,285,312,72]}
+{"kind":"textbox","id":"sh/0vu18fi5","slide":2,"text":"Primary outcome","textPreview":"Primary outcome","textChars":15,"textLines":1,"bbox":[74,470,260,34]}
+{"kind":"textbox","id":"sh/ful0fa1k","slide":2,"text":"Satisfaction with the decision process","textPreview":"Satisfaction with the decision process","textChars":38,"textLines":1,"bbox":[74,510,1000,54]}
+{"kind":"notes","id":"nt/ihkn9x","slide":2,"text":"The proposal tests these possibilities rather than assuming fewer options are always preferable. Product satisfaction, purchase intention, and permission for AI to execute a purchase are different outcomes.\n\nSources: Mochon (2013); Chernev et al. (2015)."}
+{"kind":"slide","id":"sl/goqid7","slide":3,"title":"FRAMEWORK","textShapes":4}
+{"kind":"shape","id":"sh/tsnulgfu","slide":3,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/6pcbalgj","slide":3,"text":"FRAMEWORK","textPreview":"FRAMEWORK","textChars":9,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/7qlcjqx4","slide":3,"text":"Four constructs that must remain separate","textPreview":"Four constructs that must remain separate","textChars":41,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/gvetgvel","slide":3,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/hwnup0f6","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"textbox","id":"sh/fu5cnqx0","slide":3,"text":"A small displayed set can come from a large catalogue.","textPreview":"A small displayed set can come from a large catalogue.","textChars":54,"textLines":1,"bbox":[74,566,1080,42]}
+{"kind":"table","id":"tb/fax8z690","slide":3,"name":"","rows":5,"cols":2,"preview":"Construct | Meaning","bbox":[72,184,1136,330]}
+{"kind":"notes","id":"nt/goqid7","slide":3,"text":"These dimensions can vary independently. Showing one item does not mean the assistant can purchase it. Comparing retailers with different catalogue sizes is also different from varying the interface within one retailer.\n\nSources: Häubl & Trifts (2000); Parasuraman et al. (2000)."}
+{"kind":"slide","id":"sl/dkn0u7","slide":4,"title":"FRAMEWORK","textShapes":4}
+{"kind":"shape","id":"sh/7a9oby9g","slide":4,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/8bi54ja1","slide":4,"text":"FRAMEWORK","textPreview":"FRAMEWORK","textChars":9,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/9cr6dor6","slide":4,"text":"Four modes of shopping assistance","textPreview":"Four modes of shopping assistance","textChars":33,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/ud0n6t8r","slide":4,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/ve9ofy9c","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"textbox","id":"sh/hgb6h8ri","slide":4,"text":"Study-specific modes, not a universal maturity ladder","textPreview":"Study-specific modes, not a universal maturity ladder","textChars":53,"textLines":1,"bbox":[72,562,1040,36]}
+{"kind":"table","id":"tb/9k7u5c7y","slide":4,"name":"","rows":5,"cols":3,"preview":"Mode | AI role | Consumer role","bbox":[64,178,1152,344]}
+{"kind":"notes","id":"nt/dkn0u7","slide":4,"text":"The four shopping modes are an operational design choice. L3 and L4 differ in when order authorization occurs. Avoid presenting L4 as the best or inevitable endpoint.\n\nSources: Adapted conceptually from Parasuraman et al. (2000)."}
+{"kind":"slide","id":"sl/271etw","slide":5,"title":"PRIOR EVIDENCE","textShapes":4}
+{"kind":"shape","id":"sh/mtkj61s7","slide":5,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/9gvihwry","slide":5,"text":"PRIOR EVIDENCE","textPreview":"PRIOR EVIDENCE","textChars":14,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/8vm18bad","slide":5,"text":"Choice overload is conditional","textPreview":"Choice overload is conditional","textChars":30,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/vid0j694","slide":5,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/ah4ja1sj","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"textbox","id":"sh/wjm1cbap","slide":5,"text":"1 vs 4 tests insufficiency. 4 vs 12 tests excess effort.","textPreview":"1 vs 4 tests insufficiency. 4 vs 12 tests excess effort.","textChars":56,"textLines":1,"bbox":[74,545,1090,42]}
+{"kind":"table","id":"tb/8ny9szql","slide":5,"name":"","rows":4,"cols":2,"preview":"Evidence | Design implication","bbox":[72,190,1136,292]}
+{"kind":"notes","id":"nt/271etw","slide":5,"text":"If four performs best among the three tested sizes, the result establishes that comparison only. It does not establish an exact optimal number across products or consumers.\n\nSources: Scheibehenne et al. (2010); Chernev et al. (2015); Mochon (2013)."}
+{"kind":"slide","id":"sl/cfhe4d","slide":6,"title":"PRIOR EVIDENCE","textShapes":8}
+{"kind":"shape","id":"sh/sj6h4nu5","slide":6,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/7ixgvitk","slide":6,"text":"PRIOR EVIDENCE","textPreview":"PRIOR EVIDENCE","textChars":14,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/6xof2dcf","slide":6,"text":"What adjacent AI research already tells us","textPreview":"What adjacent AI research already tells us","textChars":42,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/hozy1sb2","slide":6,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/gnqh8nuh","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"shape","id":"sh/fmhgzitw","slide":6,"bbox":[82,184,11,11]}
+{"kind":"textbox","id":"sh/ul8z6xcb","slide":6,"text":"Decision aids can improve screening and comparison.","textPreview":"Decision aids can improve screening and comparison.","textChars":51,"textLines":1,"bbox":[110,174,1052,74]}
+{"kind":"shape","id":"sh/psjy5cby","slide":6,"bbox":[82,266,11,11]}
+{"kind":"textbox","id":"sh/4rqhc7ud","slide":6,"text":"Recommender experience depends on perceived quality and variety.","textPreview":"Recommender experience depends on perceived quality and variety.","textChars":64,"textLines":1,"bbox":[110,256,1052,74]}
+{"kind":"shape","id":"sh/utsbmlkb","slide":6,"bbox":[82,348,11,11]}
+{"kind":"textbox","id":"sh/vu1cfq1w","slide":6,"text":"Voice shopping links fewer evaluated alternatives with satisfaction and delegation.","textPreview":"Voice shopping links fewer evaluated alternatives with satisfaction and delegation.","textChars":83,"textLines":1,"bbox":[110,338,1052,74]}
+{"kind":"shape","id":"sh/gvatov2h","slide":6,"bbox":[82,430,11,11]}
+{"kind":"textbox","id":"sh/hwjuh0j2","slide":6,"text":"Chatbot communication is associated with consumer benefit and impulse shopping.","textPreview":"Chatbot communication is associated with consumer benefit and impulse shopping.","textChars":79,"textLines":1,"bbox":[110,420,1052,74]}
+{"kind":"shape","id":"sh/ixsbqlk7","slide":6,"bbox":[82,532,1080,78]}
+{"kind":"textbox","id":"sh/3y1cjq1s","slide":6,"text":"Extension: randomize the initial displayed set and separate it from purchase authority.","textPreview":"Extension: randomize the initial displayed set and separate it from purchase authority.","textChars":87,"textLines":1,"bbox":[108,551,1030,40]}
+{"kind":"notes","id":"nt/cfhe4d","slide":6,"text":"The contribution is not simply that AI reduces choice overload. The proposed design distinguishes assigned exposure from a shopper's decision to stop searching. Pang et al. surveyed 541 Chinese online shoppers. Their model is relevant background, but it does not identify the causal effect of set size.\n\nSources: Häubl & Trifts (2000); Knijnenburg et al. (2012); Mari et al. (2026); Pang et al. (2026), DOI 10.1016/j.chb.2026.108999."}
+{"kind":"slide","id":"sl/sllodk","slide":7,"title":"INDIVIDUAL DIFFERENCES","textShapes":4}
+{"kind":"shape","id":"sh/7up4zqxg","slide":7,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/8vylsby1","slide":7,"text":"INDIVIDUAL DIFFERENCES","textPreview":"INDIVIDUAL DIFFERENCES","textChars":22,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/twrm1gf6","slide":7,"text":"Maximizing is not one thing","textPreview":"Maximizing is not one thing","textChars":27,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/ypg3m1gj","slide":7,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/jqp4v6x4","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"textbox","id":"sh/ls7mxgfa","slide":7,"text":"Wanting more options does not necessarily mean feeling more satisfied.","textPreview":"Wanting more options does not necessarily mean feeling more satisfied.","textChars":70,"textLines":1,"bbox":[74,546,1100,44]}
+{"kind":"table","id":"tb/dcr6po3y","slide":7,"name":"","rows":4,"cols":2,"preview":"Tendency | Research implication","bbox":[72,186,1136,296]}
+{"kind":"notes","id":"nt/sllodk","slide":7,"text":"Use continuous pretreatment measures rather than splitting the sample at its median. Analyze best-choice goal separately from alternative-search strategy.\n\nSources: Cheek & Schwartz (2016); Kim (2023)."}
+{"kind":"slide","id":"sl/m090xr","slide":8,"title":"THEORY","textShapes":13}
+{"kind":"shape","id":"sh/47idwje1","slide":8,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/j69cnexg","slide":8,"text":"THEORY","textPreview":"THEORY","textChars":6,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/i5gvu9wv","slide":8,"text":"Proposed conceptual model","textPreview":"Proposed conceptual model","textChars":25,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/h47ul4fa","slide":8,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/w3ydsze5","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"shape","id":"sh/v2pcjuxk","slide":8,"bbox":[68,186,250,42]}
+{"kind":"textbox","id":"sh/u1gvqpwz","slide":8,"text":"INITIAL DISPLAY","textPreview":"INITIAL DISPLAY","textChars":15,"textLines":1,"bbox":[80,193,226,28]}
+{"kind":"textbox","id":"sh/907uh4fe","slide":8,"text":"1 · 4 · 12 options","textPreview":"1 · 4 · 12 options","textChars":18,"textLines":1,"bbox":[76,243,240,55]}
+{"kind":"shape","id":"sh/8zydozet","slide":8,"bbox":[361,214,310,94]}
+{"kind":"textbox","id":"sh/m9cfml4n","slide":8,"text":"Decision effort","textPreview":"Decision effort","textChars":15,"textLines":1,"bbox":[381,240,270,38]}
+{"kind":"shape","id":"sh/7algvql8","slide":8,"bbox":[361,350,310,94]}
+{"kind":"textbox","id":"sh/8buhovmt","slide":8,"text":"Set insufficiency","textPreview":"Set insufficiency","textChars":17,"textLines":1,"bbox":[381,376,270,38]}
+{"kind":"shape","id":"sh/9c3yx03e","slide":8,"bbox":[766,275,390,114]}
+{"kind":"textbox","id":"sh/y5sfi14r","slide":8,"text":"Decision-process\nsatisfaction","textPreview":"Decision-process | satisfaction","textChars":29,"textLines":2,"bbox":[792,296,338,72]}
+{"kind":"textbox","id":"sh/z6lgr65c","slide":8,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[317,286,44,48]}
+{"kind":"textbox","id":"sh/k7uxkbmx","slide":8,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[684,286,64,48]}
+{"kind":"textbox","id":"sh/l83ytgn2","slide":8,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[684,392,64,48]}
+{"kind":"shape","id":"sh/ahsfe14f","slide":8,"bbox":[68,514,1088,74]}
+{"kind":"textbox","id":"sh/bi1gn650","slide":8,"text":"Moderator: pretreatment alternative-search tendency","textPreview":"Moderator: pretreatment alternative-search tendency","textChars":51,"textLines":1,"bbox":[92,533,650,34]}
+{"kind":"textbox","id":"sh/fmhcv2ls","slide":8,"text":"Behavior: expand · inspect · select · defer","textPreview":"Behavior: expand · inspect · select · defer","textChars":43,"textLines":1,"bbox":[740,533,390,34]}
+{"kind":"notes","id":"nt/m090xr","slide":8,"text":"Set size points to each proposed mediator and directly to satisfaction. The mediators are proposed negative pathways. Same-session mediation is consistent with a mechanism but cannot prove causal ordering.\n\nSources: Proposed model informed by choice and recommender research."}
+{"kind":"slide","id":"sl/o8onqk","slide":9,"title":"DESIGN","textShapes":13}
+{"kind":"shape","id":"sh/0fmxwvah","slide":9,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/zedgnqtw","slide":9,"text":"DESIGN","textPreview":"DESIGN","textChars":6,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/yd4fulsb","slide":9,"text":"Main experiment","textPreview":"Main experiment","textChars":15,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/94fytkby","slide":9,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/83mh0fad","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"shape","id":"sh/n2dgrats","slide":9,"bbox":[74,190,356,164]}
+{"kind":"textbox","id":"sh/m14fy5sn","slide":9,"text":"GROUP A","textPreview":"GROUP A","textChars":7,"textLines":1,"bbox":[94,212,316,30]}
+{"kind":"textbox","id":"sh/p8byhgbu","slide":9,"text":"1 initial option","textPreview":"1 initial option","textChars":16,"textLines":1,"bbox":[94,268,316,46]}
+{"kind":"shape","id":"sh/o72xoba9","slide":9,"bbox":[471,190,356,164]}
+{"kind":"textbox","id":"sh/i5orylkr","slide":9,"text":"GROUP B","textPreview":"GROUP B","textChars":7,"textLines":1,"bbox":[491,212,316,30]}
+{"kind":"textbox","id":"sh/j6x8761c","slide":9,"text":"4 initial options","textPreview":"4 initial options","textChars":17,"textLines":1,"bbox":[491,268,316,46]}
+{"kind":"shape","id":"sh/47690b2x","slide":9,"bbox":[868,190,356,164]}
+{"kind":"textbox","id":"sh/58fq9gji","slide":9,"text":"GROUP C","textPreview":"GROUP C","textChars":7,"textLines":1,"bbox":[888,212,316,30]}
+{"kind":"textbox","id":"sh/69or2lk3","slide":9,"text":"12 initial options","textPreview":"12 initial options","textChars":18,"textLines":1,"bbox":[888,268,316,46]}
+{"kind":"textbox","id":"sh/rax8bq1o","slide":9,"text":"All groups use L2: AI advises; the consumer decides and checks out.","textPreview":"All groups use L2: AI advises; the consumer decides and checks out.","textChars":67,"textLines":1,"bbox":[84,412,1080,42]}
+{"kind":"shape","id":"sh/sb694v2t","slide":9,"bbox":[164,488,11,11]}
+{"kind":"textbox","id":"sh/tczad0je","slide":9,"text":"One product category","textPreview":"One product category","textChars":20,"textLines":1,"bbox":[192,478,922,38]}
+{"kind":"shape","id":"sh/ed8r65kz","slide":9,"bbox":[164,534,11,11]}
+{"kind":"textbox","id":"sh/fehsfq1k","slide":9,"text":"Matched product information","textPreview":"Matched product information","textChars":27,"textLines":1,"bbox":[192,524,922,38]}
+{"kind":"shape","id":"sh/b2h8nahs","slide":9,"bbox":[164,580,11,11]}
+{"kind":"textbox","id":"sh/q187u5g7","slide":9,"text":"Identical recommendation rules","textPreview":"Identical recommendation rules","textChars":30,"textLines":1,"bbox":[192,570,922,38]}
+{"kind":"notes","id":"nt/o8onqk","slide":9,"text":"Use a single substitutable category such as used wireless headphones. The same top recommendation must be present across conditions for a given preference profile. Counts are pilot conditions, not established optima."}
+{"kind":"slide","id":"sl/wdy0m1","slide":10,"title":"DESIGN CONTROLS","textShapes":9}
+{"kind":"shape","id":"sh/y1snedor","slide":10,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/l4j6p87i","slide":10,"text":"DESIGN CONTROLS","textPreview":"DESIGN CONTROLS","textChars":15,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/k3a5g36x","slide":10,"text":"Control communication as well as products","textPreview":"Control communication as well as products","textChars":41,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/beh4jyp0","slide":10,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/ad8natov","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"shape","id":"sh/x0jml876","slide":10,"bbox":[80,176,11,11]}
+{"kind":"textbox","id":"sh/wzq5c36l","slide":10,"text":"Capture preferences before random assignment.","textPreview":"Capture preferences before random assignment.","textChars":45,"textLines":1,"bbox":[108,166,1072,68]}
+{"kind":"shape","id":"sh/vulov25k","slide":10,"bbox":[80,252,11,11]}
+{"kind":"textbox","id":"sh/u9cnmxoz","slide":10,"text":"Keep the top item and explanation identical.","textPreview":"Keep the top item and explanation identical.","textChars":44,"textLines":1,"bbox":[108,242,1072,68]}
+{"kind":"shape","id":"sh/gve90ral","slide":10,"bbox":[80,328,11,11]}
+{"kind":"textbox","id":"sh/hwnatwr6","slide":10,"text":"Pretest added options for fit and meaningful differences.","textPreview":"Pretest added options for fit and meaningful differences.","textChars":57,"textLines":1,"bbox":[108,318,1072,68]}
+{"kind":"shape","id":"sh/utcry1sf","slide":10,"bbox":[80,404,11,11]}
+{"kind":"textbox","id":"sh/fu5srm90","slide":10,"text":"Match tone, response timing, personalization, and question opportunities.","textPreview":"Match tone, response timing, personalization, and question opportunities.","textChars":73,"textLines":1,"bbox":[108,394,1072,68]}
+{"kind":"shape","id":"sh/8ru9wrap","slide":10,"bbox":[80,480,11,11]}
+{"kind":"textbox","id":"sh/ts3apwru","slide":10,"text":"Offer the same deferral and expansion routes.","textPreview":"Offer the same deferral and expansion routes.","textChars":45,"textLines":1,"bbox":[108,470,1072,68]}
+{"kind":"shape","id":"sh/6pcruhsj","slide":10,"bbox":[80,570,1090,48]}
+{"kind":"textbox","id":"sh/7qlsnm94","slide":10,"text":"Treatment = initial presentation policy, not total products eventually viewed","textPreview":"Treatment = initial presentation policy, not total products eventually viewed","textChars":77,"textLines":1,"bbox":[98,580,1052,28]}
+{"kind":"notes","id":"nt/wdy0m1","slide":10,"text":"Pang et al. makes communication an important control. Explanation structure, responsiveness, conversational style, and degree of individuation should not vary with set-size condition. Analyze by assigned condition even when participants expand.\n\nSources: Pang et al. (2026); matched-stimulus design principles."}
+{"kind":"slide","id":"sl/cgxiik","slide":11,"title":"HYPOTHESES","textShapes":8}
+{"kind":"shape","id":"sh/tkrexkru","slide":11,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/6h0v2583","slide":11,"text":"HYPOTHESES","textPreview":"HYPOTHESES","textChars":10,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/7i9wva9o","slide":11,"text":"Two primary, falsifiable contrasts","textPreview":"Two primary, falsifiable contrasts","textChars":34,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/g72d8fql","slide":11,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/h8be1k7q","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"shape","id":"sh/u5kv6p8f","slide":11,"bbox":[76,188,1120,146]}
+{"kind":"shape","id":"sh/f6twza90","slide":11,"bbox":[100,219,84,42]}
+{"kind":"textbox","id":"sh/wbydwvq1","slide":11,"text":"H1","textPreview":"H1","textChars":2,"textLines":1,"bbox":[112,226,60,28]}
+{"kind":"textbox","id":"sh/xc7up0rm","slide":11,"text":"Four options produce higher decision-process satisfaction than twelve.","textPreview":"Four options produce higher decision-process satisfaction than twelve.","textChars":70,"textLines":1,"bbox":[214,214,930,70]}
+{"kind":"shape","id":"sh/dsrq5wni","slide":11,"bbox":[76,370,1120,146]}
+{"kind":"shape","id":"sh/cripcrmx","slide":11,"bbox":[100,401,84,42]}
+{"kind":"textbox","id":"sh/bq983m5c","slide":11,"text":"H2","textPreview":"H2","textChars":2,"textLines":1,"bbox":[112,408,60,28]}
+{"kind":"textbox","id":"sh/qpg7ah47","slide":11,"text":"Four options produce higher decision-process satisfaction than one.","textPreview":"Four options produce higher decision-process satisfaction than one.","textChars":67,"textLines":1,"bbox":[214,396,930,70]}
+{"kind":"textbox","id":"sh/lgrq9wnu","slide":11,"text":"Predictions apply to the pretested task, not every product or set size.","textPreview":"Predictions apply to the pretested task, not every product or set size.","textChars":71,"textLines":1,"bbox":[84,574,1090,32]}
+{"kind":"notes","id":"nt/cgxiik","slide":11,"text":"Use planned four-versus-twelve and four-versus-one contrasts with a prespecified multiplicity correction. A null result with narrow uncertainty can be informative; an imprecise result cannot establish equivalence.\n\nSources: Scheibehenne et al. (2010); Chernev et al. (2015); Mochon (2013)."}
+{"kind":"slide","id":"sl/huehoe","slide":12,"title":"HYPOTHESES","textShapes":13}
+{"kind":"shape","id":"sh/8vmtwbix","slide":12,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/nudcnq1c","slide":12,"text":"HYPOTHESES","textPreview":"HYPOTHESES","textChars":10,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/mt4bul0r","slide":12,"text":"Mechanisms and moderation","textPreview":"Mechanisms and moderation","textChars":25,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/x0fut0ze","slide":12,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/wz6t0vit","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"shape","id":"sh/vyxcrqho","slide":12,"bbox":[78,196,78,42]}
+{"kind":"textbox","id":"sh/ax4byl03","slide":12,"text":"H3","textPreview":"H3","textChars":2,"textLines":1,"bbox":[90,203,54,28]}
+{"kind":"textbox","id":"sh/5ofux0zq","slide":12,"text":"12 vs 4","textPreview":"12 vs 4","textChars":7,"textLines":1,"bbox":[188,186,220,56]}
+{"kind":"textbox","id":"sh/kn6t4vi5","slide":12,"text":"Greater perceived decision effort","textPreview":"Greater perceived decision effort","textChars":33,"textLines":1,"bbox":[416,186,724,62]}
+{"kind":"shape","id":"sh/eto7mhcz","slide":12,"bbox":[78,308,78,42]}
+{"kind":"textbox","id":"sh/fuxov2tk","slide":12,"text":"H4","textPreview":"H4","textChars":2,"textLines":1,"bbox":[90,315,54,28]}
+{"kind":"textbox","id":"sh/0v6po7u5","slide":12,"text":"1 vs 4","textPreview":"1 vs 4","textChars":6,"textLines":1,"bbox":[188,298,220,56]}
+{"kind":"textbox","id":"sh/1wfqxcbq","slide":12,"text":"Greater perceived set insufficiency","textPreview":"Greater perceived set insufficiency","textChars":35,"textLines":1,"bbox":[416,298,724,62]}
+{"kind":"shape","id":"sh/2ho7qhcb","slide":12,"bbox":[78,420,78,42]}
+{"kind":"textbox","id":"sh/nix8zmtw","slide":12,"text":"H5","textPreview":"H5","textChars":2,"textLines":1,"bbox":[90,427,54,28]}
+{"kind":"textbox","id":"sh/oj6psruh","slide":12,"text":"Search tendency","textPreview":"Search tendency","textChars":15,"textLines":1,"bbox":[188,410,220,56]}
+{"kind":"textbox","id":"sh/pkzq1wbm","slide":12,"text":"Stronger desire to see more options","textPreview":"Stronger desire to see more options","textChars":35,"textLines":1,"bbox":[416,410,724,62]}
+{"kind":"shape","id":"sh/il47exc7","slide":12,"bbox":[78,548,1064,58]}
+{"kind":"textbox","id":"sh/3mdonidc","slide":12,"text":"Exploratory: best-choice goals may differ from personal search tendency.","textPreview":"Exploratory: best-choice goals may differ from personal search tendency.","textChars":72,"textLines":1,"bbox":[98,563,1024,31]}
+{"kind":"notes","id":"nt/huehoe","slide":12,"text":"H5 concerns a measured moderator, so it does not establish that changing personality changes behavior. Keep desire to search, actual expansion, and satisfaction distinct.\n\nSources: Cheek & Schwartz (2016); Kim (2023)."}
+{"kind":"slide","id":"sl/0jrepi","slide":13,"title":"MEASUREMENT","textShapes":4}
+{"kind":"shape","id":"sh/i58321of","slide":13,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/58jmdwn6","slide":13,"text":"MEASUREMENT","textPreview":"MEASUREMENT","textChars":11,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/47al4r6l","slide":13,"text":"Outcomes and measurement","textPreview":"Outcomes and measurement","textChars":24,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/ra14f65w","slide":13,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/69s361or","slide":13,"text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"textbox","id":"sh/sbal8b6h","slide":13,"text":"Purchase intention and AI delegation intention remain separate.","textPreview":"Purchase intention and AI delegation intention remain separate.","textChars":63,"textLines":1,"bbox":[76,603,1090,30]}
+{"kind":"table","id":"tb/snyd4ji9","slide":13,"name":"","rows":7,"cols":2,"preview":"Role | Measure","bbox":[72,174,1136,402]}
+{"kind":"notes","id":"nt/0jrepi","slide":13,"text":"Communication items are secondary quality checks, not mediators in the primary model. Retrieve and check the original instruments, including Pang et al.'s measures, before translation and adaptation.\n\nSources: Heitmann et al. (2007); McKnight et al. (2002); Cheek & Schwartz (2016); Pang et al. (2026)."}
+{"kind":"slide","id":"sl/yvt8e4","slide":14,"title":"SCOPE","textShapes":8}
+{"kind":"shape","id":"sh/8jy90na9","slide":14,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/nip8ri94","slide":14,"text":"SCOPE","textPreview":"SCOPE","textChars":5,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/mhgrydsj","slide":14,"text":"Keep the first study narrow","textPreview":"Keep the first study narrow","textChars":27,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/lg7qp8ry","slide":14,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/0ve9w3ad","slide":14,"text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"shape","id":"sh/zu58ny9s","slide":14,"bbox":[82,194,11,11]}
+{"kind":"textbox","id":"sh/ytw7uts7","slide":14,"text":"Begin with one category and one clearly specified shopping need.","textPreview":"Begin with one category and one clearly specified shopping need.","textChars":64,"textLines":1,"bbox":[110,184,1052,78]}
+{"kind":"shape","id":"sh/dsnql8rm","slide":14,"bbox":[82,280,11,11]}
+{"kind":"textbox","id":"sh/creps3ah","slide":14,"text":"Measure personal relevance and familiarity before treatment.","textPreview":"Measure personal relevance and familiarity before treatment.","textChars":60,"textLines":1,"bbox":[110,270,1052,78]}
+{"kind":"shape","id":"sh/2xcf21wb","slide":14,"bbox":[82,366,11,11]}
+{"kind":"textbox","id":"sh/3ylwb6dw","slide":14,"text":"Do not infer involvement from price alone.","textPreview":"Do not infer involvement from price alone.","textChars":42,"textLines":1,"bbox":[110,356,1052,78]}
+{"kind":"shape","id":"sh/ozux4beh","slide":14,"bbox":[82,452,11,11]}
+{"kind":"textbox","id":"sh/p03edgvm","slide":14,"text":"Reserve category and purchase-stakes comparisons for later studies.","textPreview":"Reserve category and purchase-stakes comparisons for later studies.","textChars":67,"textLines":1,"bbox":[110,442,1052,78]}
+{"kind":"shape","id":"sh/etsfyhwz","slide":14,"bbox":[82,544,1076,64]}
+{"kind":"textbox","id":"sh/fu1w7mdk","slide":14,"text":"Comparing cables with laptops changes more than involvement.","textPreview":"Comparing cables with laptops changes more than involvement.","textChars":60,"textLines":1,"bbox":[104,560,1032,32]}
+{"kind":"notes","id":"nt/yvt8e4","slide":14,"text":"The current prototype should not prime satisficing by telling a low-stakes group that good enough is fine. Keep task instructions neutral unless decision strategy is deliberately manipulated.\n\nSources: Zaichkowsky (1994); proposed design scope."}
+{"kind":"slide","id":"sl/l6mewc","slide":15,"title":"STUDY 2","textShapes":7}
+{"kind":"shape","id":"sh/kfixgzel","slide":15,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/je9g7ud0","slide":15,"text":"STUDY 2","textPreview":"STUDY 2","textChars":7,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/id0fepwv","slide":15,"text":"Purchase-authority extension","textPreview":"Purchase-authority extension","textChars":28,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/t4byd4vi","slide":15,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/s32hkjux","slide":15,"text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"shape","id":"sh/6h0fi9cr","slide":15,"bbox":[82,486,72,42]}
+{"kind":"textbox","id":"sh/h8byhove","slide":15,"text":"D1","textPreview":"D1","textChars":2,"textLines":1,"bbox":[94,493,48,28]}
+{"kind":"textbox","id":"sh/g72hojut","slide":15,"text":"L4 reduces perceived order-specific control.","textPreview":"L4 reduces perceived order-specific control.","textChars":44,"textLines":1,"bbox":[176,486,950,38]}
+{"kind":"shape","id":"sh/ydwbyxw3","slide":15,"bbox":[82,548,72,42]}
+{"kind":"textbox","id":"sh/ze5cr2do","slide":15,"text":"D2","textPreview":"D2","textChars":2,"textLines":1,"bbox":[94,555,48,28]}
+{"kind":"textbox","id":"sh/kfet07e9","slide":15,"text":"L4 increases perceived transaction risk under matched conditions.","textPreview":"L4 increases perceived transaction risk under matched conditions.","textChars":65,"textLines":1,"bbox":[176,548,960,44]}
+{"kind":"table","id":"tb/a5w3mtsf","slide":15,"name":"","rows":3,"cols":2,"preview":"L3: Approve a prepared order | L4: Authorize a bounded mandate","bbox":[72,184,1136,238]}
+{"kind":"notes","id":"nt/l6mewc","slide":15,"text":"Use a simulated transaction, not real payment. Record refusal to authorize rather than excluding it. Holding the product and safeguards constant helps identify authority effects.\n\nSources: Parasuraman et al. (2000); Featherman & Pavlou (2003)."}
+{"kind":"slide","id":"sl/chww67","slide":16,"title":"NEW PAPER","textShapes":12}
+{"kind":"shape","id":"sh/kbepo7ql","slide":16,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/za58f2p0","slide":16,"text":"NEW PAPER","textPreview":"NEW PAPER","textChars":9,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/y9c7mx8f","slide":16,"text":"Communication is a pathway, not the treatment","textPreview":"Communication is a pathway, not the treatment","textChars":45,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/90nqlc72","slide":16,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/8feps7qh","slide":16,"text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"textbox","id":"sh/7e58j2pw","slide":16,"text":"Pang et al. (2026)","textPreview":"Pang et al. (2026)","textChars":18,"textLines":1,"bbox":[72,170,420,42]}
+{"kind":"textbox","id":"sh/mdw7qx8b","slide":16,"text":"Survey of 541 Chinese online shoppers · structural equation modeling","textPreview":"Survey of 541 Chinese online shoppers · structural equation modeling","textChars":68,"textLines":1,"bbox":[72,212,1000,34]}
+{"kind":"shape","id":"sh/p4369s7y","slide":16,"bbox":[76,282,230,42]}
+{"kind":"textbox","id":"sh/ojupgnqd","slide":16,"text":"AI functions","textPreview":"AI functions","textChars":12,"textLines":1,"bbox":[88,289,206,28]}
+{"kind":"textbox","id":"sh/ydk7epsn","slide":16,"text":"Contingency · attachment · individuation","textPreview":"Contingency · attachment · individuation","textChars":40,"textLines":1,"bbox":[336,286,800,44]}
+{"kind":"shape","id":"sh/jet8nut8","slide":16,"bbox":[76,364,230,42]}
+{"kind":"textbox","id":"sh/kfm9gzat","slide":16,"text":"Communication","textPreview":"Communication","textChars":13,"textLines":1,"bbox":[88,371,206,28]}
+{"kind":"textbox","id":"sh/lgvqp4be","slide":16,"text":"Responsive + conversational","textPreview":"Responsive + conversational","textChars":27,"textLines":1,"bbox":[336,368,800,44]}
+{"kind":"shape","id":"sh/6h4ri9sz","slide":16,"bbox":[76,446,230,42]}
+{"kind":"textbox","id":"sh/7id8re9k","slide":16,"text":"Outcomes","textPreview":"Outcomes","textChars":8,"textLines":1,"bbox":[88,453,206,28]}
+{"kind":"textbox","id":"sh/8jm9kjap","slide":16,"text":"Consumer benefit → impulse shopping","textPreview":"Consumer benefit → impulse shopping","textChars":35,"textLines":1,"bbox":[336,450,800,44]}
+{"kind":"shape","id":"sh/tkvqt4ra","slide":16,"bbox":[74,556,1080,62]}
+{"kind":"textbox","id":"sh/ul4rm9sv","slide":16,"text":"Use now: hold communication quality constant. Test responsive explanations later.","textPreview":"Use now: hold communication quality constant. Test responsive explanations later.","textChars":81,"textLines":1,"bbox":[96,570,1036,34]}
+{"kind":"notes","id":"nt/chww67","slide":16,"text":"The publisher abstract reports positive associations between responsive and conversational communication and consumer benefit, and between consumer benefit and impulse shopping. Emotional attachment and individuation related to both communication pathways; contingency related only to responsive communication. Because the design is a self-report survey, describe these as associations. The full coefficients and item wording still need verification. A planned-need task does not establish impulse buying.\n\nSources: Pang, H., Wang, Y., Sun, M., & Wang, R. (2026). Computers in Human Behavior, 181, 108999. https://doi.org/10.1016/j.chb.2026.108999"}
+{"kind":"slide","id":"sl/svwsi3","slide":17,"title":"BUSINESS RELEVANCE","textShapes":8}
+{"kind":"shape","id":"sh/z6loj65o","slide":17,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/k7epsbm9","slide":17,"text":"BUSINESS RELEVANCE","textPreview":"BUSINESS RELEVANCE","textChars":18,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/l8n6lgnu","slide":17,"text":"Test curation before reducing inventory","textPreview":"Test curation before reducing inventory","textChars":39,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/ahc7m147","slide":17,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/bilof65c","slide":17,"text":"17","textPreview":"17","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"shape","id":"sh/cjupobmx","slide":17,"bbox":[82,194,11,11]}
+{"kind":"textbox","id":"sh/xk36hgni","slide":17,"text":"Test the display policy before reducing inventory.","textPreview":"Test the display policy before reducing inventory.","textChars":50,"textLines":1,"bbox":[110,184,1052,74]}
+{"kind":"shape","id":"sh/udw7y54b","slide":17,"bbox":[82,276,11,11]}
+{"kind":"textbox","id":"sh/vep8rq5w","slide":17,"text":"Compare conversion and contribution per eligible visitor.","textPreview":"Compare conversion and contribution per eligible visitor.","textChars":57,"textLines":1,"bbox":[110,266,1052,74]}
+{"kind":"shape","id":"sh/n254v698","slide":17,"bbox":[82,358,11,11]}
+{"kind":"textbox","id":"sh/m1wnm1sn","slide":17,"text":"Track returns, cancellations, and delayed satisfaction.","textPreview":"Track returns, cancellations, and delayed satisfaction.","textChars":55,"textLines":1,"bbox":[110,348,1052,74]}
+{"kind":"shape","id":"sh/94n6xgre","slide":17,"bbox":[82,440,11,11]}
+{"kind":"textbox","id":"sh/o3e5obat","slide":17,"text":"Separate traffic advantages from decision-experience advantages.","textPreview":"Separate traffic advantages from decision-experience advantages.","textChars":64,"textLines":1,"bbox":[110,430,1052,74]}
+{"kind":"shape","id":"sh/b6pozq94","slide":17,"bbox":[82,536,1076,72]}
+{"kind":"textbox","id":"sh/a5gnqlsz","slide":17,"text":"Assortment reduction can help in some contexts. It is not a universal sales rule.","textPreview":"Assortment reduction can help in some contexts. It is not a universal sales rule.","textChars":81,"textLines":1,"bbox":[104,552,1032,42]}
+{"kind":"notes","id":"nt/svwsi3","slide":17,"text":"A small retailer may have higher conversion yet lower total revenue. First compare curated presentation with the existing catalogue using randomized visitors and stable pricing and promotions.\n\nSources: Boatwright & Nunes (2001)."}
+{"kind":"slide","id":"sl/oo9w9y","slide":18,"title":"EXECUTION","textShapes":14}
+{"kind":"shape","id":"sh/eh4bm9on","slide":18,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/1kvahone","slide":18,"text":"EXECUTION","textPreview":"EXECUTION","textChars":9,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/gjmtoj6t","slide":18,"text":"Analysis and feasibility","textPreview":"Analysis and feasibility","textChars":24,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/rutsbu5c","slide":18,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/6tkri9or","slide":18,"text":"18","textPreview":"18","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"shape","id":"sh/tgvad4ni","slide":18,"bbox":[78,170,46,46]}
+{"kind":"textbox","id":"sh/sfmtkz6x","slide":18,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[78,177,46,30]}
+{"kind":"textbox","id":"sh/jqts7up0","slide":18,"text":"Pilot realism, comprehension, and option composition","textPreview":"Pilot realism, comprehension, and option composition","textChars":52,"textLines":1,"bbox":[154,173,990,48]}
+{"kind":"shape","id":"sh/ipkrepov","slide":18,"bbox":[78,252,46,46]}
+{"kind":"textbox","id":"sh/cfaxony9","slide":18,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[78,259,46,30]}
+{"kind":"textbox","id":"sh/dg3yhsfu","slide":18,"text":"Preregister two primary contrasts and continuous moderators","textPreview":"Preregister two primary contrasts and continuous moderators","textChars":59,"textLines":1,"bbox":[154,255,990,48]}
+{"kind":"shape","id":"sh/qtsfmdgj","slide":18,"bbox":[78,334,46,46]}
+{"kind":"textbox","id":"sh/be1gfixo","slide":18,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[78,341,46,30]}
+{"kind":"textbox","id":"sh/oraxk3yd","slide":18,"text":"Set sample size from the smallest meaningful effect","textPreview":"Set sample size from the smallest meaningful effect","textChars":51,"textLines":1,"bbox":[154,337,990,48]}
+{"kind":"shape","id":"sh/psjyd8fy","slide":18,"bbox":[78,416,46,46]}
+{"kind":"textbox","id":"sh/2psfitg7","slide":18,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[78,423,46,30]}
+{"kind":"textbox","id":"sh/3q1gbyxs","slide":18,"text":"Analyze participants by randomized assignment","textPreview":"Analyze participants by randomized assignment","textChars":45,"textLines":1,"bbox":[154,419,990,48]}
+{"kind":"shape","id":"sh/8nehw7eh","slide":18,"bbox":[78,498,46,46]}
+{"kind":"textbox","id":"sh/9onypcf2","slide":18,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[78,505,46,30]}
+{"kind":"textbox","id":"sh/h4jy9s76","slide":18,"text":"Report estimates, uncertainty, and behavioral outcomes","textPreview":"Report estimates, uncertainty, and behavioral outcomes","textChars":54,"textLines":1,"bbox":[154,501,990,48]}
+{"kind":"textbox","id":"sh/g3axg76l","slide":18,"text":"If recruitment is limited, prioritize the three-condition main study.","textPreview":"If recruitment is limited, prioritize the three-condition main study.","textChars":69,"textLines":1,"bbox":[84,603,1080,30]}
+{"kind":"notes","id":"nt/oo9w9y","slide":18,"text":"Use a prespecified correction for the primary contrasts. Moderation needs separate power planning. Avoid post-treatment clicks, trust, or perceived quality as routine covariates."}
+{"kind":"slide","id":"sl/12c4d6","slide":19,"title":"CLOSE","textShapes":10}
+{"kind":"shape","id":"sh/0fyt0re1","slide":19,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/fepcrmxg","slide":19,"text":"CLOSE","textPreview":"CLOSE","textChars":5,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/edgbyhwv","slide":19,"text":"Contribution and application","textPreview":"Contribution and application","textChars":28,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/dc7upcfa","slide":19,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/sbetwry5","slide":19,"text":"19","textPreview":"19","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"textbox","id":"sh/ra5cnmxk","slide":19,"text":"RESEARCH","textPreview":"RESEARCH","textChars":8,"textLines":1,"bbox":[72,190,350,30]}
+{"kind":"shape","id":"sh/q9wbuhgz","slide":19,"bbox":[72,236,350,4]}
+{"kind":"textbox","id":"sh/58nulcfe","slide":19,"text":"Identify when AI narrowing supports satisfaction and when alternatives should return.","textPreview":"Identify when AI narrowing supports satisfaction and when alternatives should return.","textChars":85,"textLines":1,"bbox":[72,278,350,190]}
+{"kind":"textbox","id":"sh/47ets7yt","slide":19,"text":"PRODUCT","textPreview":"PRODUCT","textChars":7,"textLines":1,"bbox":[469,190,350,30]}
+{"kind":"shape","id":"sh/6dwj2dgv","slide":19,"bbox":[469,236,350,4]}
+{"kind":"textbox","id":"sh/re50bihg","slide":19,"text":"Build preference-based recommendations, meaningful comparisons, optional expansion, and explicit permissions.","textPreview":"Build preference-based recommendations, meaningful comparisons, optional expansion, and explicit permissions.","textChars":109,"textLines":1,"bbox":[469,278,350,190]}
+{"kind":"textbox","id":"sh/sfe14ny1","slide":19,"text":"NEXT TEST","textPreview":"NEXT TEST","textChars":9,"textLines":1,"bbox":[866,190,350,30]}
+{"kind":"shape","id":"sh/t0n2dszm","slide":19,"bbox":[866,236,350,4]}
+{"kind":"textbox","id":"sh/i9cjydgz","slide":19,"text":"Ask whether truthful evidence of a broad search makes a shortlist feel sufficient.","textPreview":"Ask whether truthful evidence of a broad search makes a shortlist feel sufficient.","textChars":82,"textLines":1,"bbox":[866,278,350,190]}
+{"kind":"textbox","id":"sh/jal07ih4","slide":19,"text":"The result can justify a curation default, not a universal optimum.","textPreview":"The result can justify a curation default, not a universal optimum.","textChars":67,"textLines":1,"bbox":[80,570,1090,38]}
+{"kind":"notes","id":"nt/12c4d6","slide":19,"text":"The design can support a curation default for a defined task and population. It cannot prove that all customers prefer four products or that small inventories always outperform large ones."}
+{"kind":"slide","id":"sl/08ttaq","slide":20,"title":"REFERENCES","textShapes":14}
+{"kind":"shape","id":"sh/ovy1sv6d","slide":20,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/3up0zqp8","slide":20,"text":"REFERENCES","textPreview":"REFERENCES","textChars":10,"textLines":1,"bbox":[64,38,500,26]}
+{"kind":"textbox","id":"sh/2tgjqlon","slide":20,"text":"Core sources","textPreview":"Core sources","textChars":12,"textLines":1,"bbox":[64,72,1130,64]}
+{"kind":"shape","id":"sh/dk72507a","slide":20,"bbox":[64,142,1150,2]}
+{"kind":"textbox","id":"sh/cjy1wf6p","slide":20,"text":"20","textPreview":"20","textChars":2,"textLines":1,"bbox":[1160,666,52,24]}
+{"kind":"textbox","id":"sh/bip03ap4","slide":20,"text":"CHOICE","textPreview":"CHOICE","textChars":6,"textLines":1,"bbox":[78,166,220,30]}
+{"kind":"textbox","id":"sh/qxgju5oj","slide":20,"text":"Scheibehenne et al. (2010) · Chernev et al. (2015) · Mochon (2013)","textPreview":"Scheibehenne et al. (2010) · Chernev et al. (2015) · Mochon (2013)","textChars":66,"textLines":1,"bbox":[308,164,846,50]}
+{"kind":"shape","id":"sh/tonitg7q","slide":20,"bbox":[78,220,1076,1]}
+{"kind":"textbox","id":"sh/sne1kb65","slide":20,"text":"AI + AUTOMATION","textPreview":"AI + AUTOMATION","textChars":15,"textLines":1,"bbox":[78,252,220,30]}
+{"kind":"textbox","id":"sh/adgj6107","slide":20,"text":"Häubl & Trifts (2000) · Knijnenburg et al. (2012) · Mari et al. (2026)","textPreview":"Häubl & Trifts (2000) · Knijnenburg et al. (2012) · Mari et al. (2026)","textChars":70,"textLines":1,"bbox":[308,250,846,50]}
+{"kind":"shape","id":"sh/bepkf6hc","slide":20,"bbox":[78,306,1076,1]}
+{"kind":"textbox","id":"sh/cfy18bix","slide":20,"text":"TRAITS + MEASURES","textPreview":"TRAITS + MEASURES","textChars":17,"textLines":1,"bbox":[78,338,220,30]}
+{"kind":"textbox","id":"sh/xg72hwzi","slide":20,"text":"Cheek & Schwartz (2016) · Kim (2023) · Heitmann et al. (2007)","textPreview":"Cheek & Schwartz (2016) · Kim (2023) · Heitmann et al. (2007)","textChars":61,"textLines":1,"bbox":[308,336,846,50]}
+{"kind":"shape","id":"sh/yhg3a103","slide":20,"bbox":[78,392,1076,1]}
+{"kind":"textbox","id":"sh/zi9kj6ho","slide":20,"text":"COMMUNICATION","textPreview":"COMMUNICATION","textChars":13,"textLines":1,"bbox":[78,424,220,30]}
+{"kind":"textbox","id":"sh/kjilcbi9","slide":20,"text":"Pang et al. (2026), Computers in Human Behavior 181, 108999","textPreview":"Pang et al. (2026), Computers in Human Behavior 181, 108999","textChars":59,"textLines":1,"bbox":[308,422,846,50]}
+{"kind":"shape","id":"sh/l4r2lgzu","slide":20,"bbox":[78,478,1076,1]}
+{"kind":"textbox","id":"sh/m503el0z","slide":20,"text":"RISK + ASSORTMENT","textPreview":"RISK + ASSORTMENT","textChars":17,"textLines":1,"bbox":[78,510,220,30]}
+{"kind":"textbox","id":"sh/769knqhk","slide":20,"text":"Featherman & Pavlou (2003) · Boatwright & Nunes (2001)","textPreview":"Featherman & Pavlou (2003) · Boatwright & Nunes (2001)","textChars":54,"textLines":1,"bbox":[308,508,846,50]}
+{"kind":"shape","id":"sh/jatkvqxs","slide":20,"bbox":[78,564,1076,1]}
+{"kind":"textbox","id":"sh/i9kj2lw7","slide":20,"text":"Full references and evidence limitations are in the speaker notes and research memo.","textPreview":"Full references and evidence limitations are in the speaker notes and research memo.","textChars":84,"textLines":1,"bbox":[80,625,1080,30]}
+{"kind":"notes","id":"nt/08ttaq","slide":20,"text":"Full bibliographic details appear in research/revised-slide-text.md. Slides 8 through 12 and 15 contain proposed design choices and hypotheses. Slides 18 and 19 contain recommendations and intended applications, not results. Pang et al. (2026): https://doi.org/10.1016/j.chb.2026.108999"}

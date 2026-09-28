@@ -1,0 +1,288 @@
+# Shop — Adjustable AI Agency in Agentic Commerce
+
+Participant-ready prototype for the thesis study. It is the stimulus **and** the
+questionnaire: one participant, three shopping tasks, one JSON file out.
+
+## What this version tests
+
+**Within-subjects, with the agency level as an outcome rather than a treatment.**
+
+The earlier draft was a 4 x 3 between-subjects grid. At the planned sample of
+**15 participants** that is roughly one person per cell, which cannot support
+any comparison at all. So the design was turned inside out:
+
+- **Involvement is manipulated within-subjects.** Every participant runs all
+  three tiers back to back, in a randomised order. 15 participants give 45
+  task observations rather than 15, and each person acts as their own control,
+  which is what removes between-person variance from the comparison.
+- **Agency level is chosen, not assigned.** The participant sets it themselves
+  on an on-screen dial at the start of each task and may move it at any point.
+  *Which level they pick, and whether they pick a lower one as the stakes rise,
+  is the measure* — the question the study actually cares about.
+
+**Factor — AI agency level.** Each level adds exactly one capability to the
+level below it. The participant picks one.
+
+| Level | What the AI adds | Who acts |
+|---|---|---|
+| L1 Browse | Retrieves the listings that match your brief | You evaluate and you buy |
+| L2 Recommend | + ranks them and names a top pick, with reasons | You evaluate and you buy |
+| L3 Confirm | + prepares the order for its pick | You approve it, then it acts |
+| L4 Auto | + places the order inside rules you set first | You set the rules and review after |
+
+**Factor — product involvement.** One category per tier; all three are run by
+every participant, in a counterbalanced order.
+
+| Tier | Category | Typical price |
+|---|---|---|
+| Low | Phone charging accessories | NT$250-1,200 |
+| Medium | Used wireless earbuds | NT$1,800-4,000 |
+| High | Used phones and laptops | NT$14,000-46,000 |
+
+### The two things held constant
+
+**Every level shows exactly four listings** (`SET_SIZE` in `src/lib/study.ts`).
+Without this, L1 would show a long list and L4 would show nothing, so the dial
+would move authority *and* the size of the choice set at the same time and no
+effect could be attributed to either. The set size is fixed in code and is not
+settable from the URL or from any control in the interface.
+
+**The focal product is matched across levels.** For any given preference profile
+the item ranked first at L1/L2, the item L3 prepares an order for, and the item
+L4 actually buys are the same listing. Ranking carries a small penalty for
+missing protection and for a seller below 4.5, which keeps the top listing
+inside a reasonable default mandate — so an L3-versus-L4 difference cannot be
+explained away as "they were offered different products". Verified across every
+tier x priority x condition combination.
+
+The recommendation logic, the explanation text, the catalogue and the
+protections are identical across levels for a given preference profile. Only
+authority moves.
+
+## Running a participant
+
+**One link, handed to everyone: `/`.** Nothing about the session is readable
+from or settable by the URL — no `level`, no `tier`, no `set`. The tier order is
+randomised on load and the agency dial starts unset, so a preselected level
+cannot seed the one thing being measured.
+
+The researcher bar at the top shows **only the participant id and the task in
+progress**, plus restart and submit. It deliberately does not show the
+agency level: a researcher sitting beside the participant who can read "L1" off
+the screen is in a position to nudge it.
+
+## Participant flow
+
+Three tasks in a row, then one closing battery.
+
+**Per task** (repeated for low, medium and high, in a randomised order):
+
+1. **Briefing** — the shopping task for this tier. The name is asked once, on
+   the first task only.
+2. **The dial** — the store opens with the assistance panel already expanded and
+   the level unset. The participant chooses L1-L4, or ignores the assistant
+   entirely and shops the catalogue by hand.
+3. **Requirements** — budget, what matters most, lowest acceptable condition,
+   familiarity, shopping-around tendency. At L4 also the mandate: spending
+   limit, minimum condition, minimum seller rating, whether protection is
+   required.
+4. **Decide** — differs by the level they chose:
+   - L1: four unranked listings -> buy one, or decline.
+   - L2: the same four, ranked, with a top pick and reasons -> buy one, or decline.
+   - L3: a prepared order -> approve, switch the item then approve, or reject.
+   - L4: a placed order with a receipt -> keep it or cancel it.
+
+   They may reopen the dial and change level at any point during the task. Doing
+   so clears that task's shop state so the new level runs clean, and the move is
+   logged with a timestamp.
+5. **Short questionnaire** — the constructs that move with the product: who
+   decided, what could go wrong, and how much this category matters (the
+   involvement manipulation check, which must be asked per tier).
+
+**After the third task:** the closing battery — convenience, trust, purchase
+intention and the agency manipulation checks — asked once, about the assistant
+as a whole.
+
+The split matters. Asking all 22 items three times over is 66 Likert items in
+one sitting, which invites fatigue and straight-lining by the third run.
+
+## What is measured
+
+All items are 7-point agreement scales, defined in `scaleBlocks`
+(`src/lib/study.ts`) so the wording lives in one place.
+
+| Construct | Items | When | Maps to |
+|---|---|---|---|
+| Perceived user control | decided, influence, could change | after each task | H2, H4, H9 |
+| Perceived risk | financial, performance, privacy, hassle | after each task | H3, H5, H8 |
+| Manipulation check — involvement | important, matters, care, relevant | after each task | short PII |
+| Perceived convenience | time, effort, ease | once, at the end | H1, H6 |
+| Trust in the agent | competence, benevolence, integrity | once, at the end | H4, H5, H7 |
+| Purchase intention | similar purchase, likely, recommend | once, at the end | H7 with the behaviour below |
+| Manipulation check — agency | could buy without asking, approved the order | once, at the end | — |
+
+Per-task items are the ones that genuinely move with the product; the rest are
+judgements about the assistant as a whole and are asked once. The split is set
+by `perScenarioBlocks` and `finalBlocks` in `src/lib/study.ts`.
+
+**The primary behavioural measure is the level they chose.**
+`firstChosenLevel`, `finalLevel` and the timestamped `levelChanges` are recorded
+per task, so chosen authority can be read against involvement tier within a
+participant.
+
+**Purchase response is behaviour plus intention.** The behavioural half is
+recorded as `decision.route`:
+
+| Route | Level | Outcome |
+|---|---|---|
+| `bought` / `deferred` | L1, L2 | accepted / deferred |
+| `approved` / `approved_after_change` / `rejected` | L3 | accepted / rejected |
+| `kept` / `cancelled` | L4 | accepted / rejected |
+
+## Exported data
+
+One JSON object per participant, covering all three tasks:
+
+```jsonc
+{
+  "participantId": "P-MU45KV6I-JVY7",
+  "participantName": "Pilot",
+  "design": {
+    "involvement": "within-subjects",
+    "agencyLevel": "participant-chosen",
+    "tierOrder": ["medium", "high", "low"],  // this participant's randomised order
+    "setSize": 4,
+    "scenarioCount": 3
+  },
+
+  "scenarios": [                     // one entry per tier, in the order run
+    {
+      "tier": "medium",
+      "order": 1,
+      "firstChosenLevel": "L2",      // what they reached for first
+      "finalLevel": "L4",            // what they ended the task on
+      "levelChanges": [              // every move, timestamped
+        { "level": "L2", "source": "chosen",   "atMs": 27292 },
+        { "level": "L4", "source": "adjusted", "atMs": 57510 }
+      ],
+      "assistantRun": true,
+      "profile":  { "budget": 3000, "priority": "balanced", "condition": "C", … },
+      "mandate":  { "maxPrice": 3000, … },      // L4 only, else null
+      "shown":    ["md-quietbud-s4", …],        // always four
+      "agentSelected": "md-quietbud-s4",        // L3 proposal or L4 purchase
+      "decision": { "outcome": "accepted", "route": "kept", "atMs": 89449, … },
+      "purchasedIds": ["md-quietbud-s4"],
+      "boughtOutsideShortlist": false,
+      "responses": { "ctrl_decided": 4, "risk_financial": 4, "inv_important": 4, … }
+    },
+    { "tier": "high", "order": 2, … },
+    { "tier": "low",  "order": 3, … }
+  ],
+
+  "finalResponses": { "conv_time": 6, "trust_competence": 5, "pi_likely": 4, … },
+  "events": [
+    { "kind": "scenario_start",  "at": 16349, "level": null, "tier": "medium", … },
+    { "kind": "level_chosen",    "at": 27292, "level": "L2", "tier": "medium", … },
+    { "kind": "level_changed",   "at": 57510, "level": "L4", "detail": "L2 → L4" },
+    { "kind": "keep_order",      "at": 89449, "level": "L4", … }
+  ]
+}
+```
+
+`atMs` and `at` are milliseconds from the start of the whole session, so times
+are comparable across all three tasks.
+
+`events` gives you time-on-task and the process trace: how long before a
+decision, whether the participant opened details, whether they switched the
+item at L3, whether they cancelled at L4, and every time they moved the dial.
+
+The file is written to `localStorage` after each task, so a browser crash on
+task three does not cost tasks one and two. On the closing screen the
+participant presses **Submit my response**, which POSTs the session to
+`/api/responses`; the server writes it as one JSON file into `./responses/` on
+the machine serving the study. Over an ngrok tunnel that means every session
+collects itself on the researcher's laptop — participants never have to send a
+file on. The same submit sits in the researcher bar once the session is
+complete.
+
+If the submit fails (a dropped tunnel), the participant is offered the JSON
+download as a fallback and the session is still in `localStorage`.
+
+`responses/` is gitignored: it holds real participant data.
+
+## The analysis dashboard — `/dashboard`
+
+A researcher-facing route, in three tabs, served by the same dev server. It
+opens on tab 3.
+
+1. **The reference study** — how Pang, Wang, Sun & Wang (2026, *Computers in
+   Human Behavior* 181, 108999) reached their results: the O-S-O-R frame that
+   orders their variables, the seven-step method chain from screening item to
+   SEM, and the nine standardized paths drawn as a model with the one path that
+   did not hold marked.
+2. **This study** — the design, the dial, the tiers, the primary prediction as
+   two diagrams, and H1–H9 as an expandable list.
+3. **Put together** — leads with **what the dial gains you and what it costs**:
+   convenience, control and risk as a signed swing in scale points, first across
+   the authority boundary (L1–L2 *it advises* vs L3–L4 *it acts*) and then
+   across the stakes (low vs high involvement). Then the primary measure as one
+   line per participant, the tables behind those bars, a hypothesis scoreboard,
+   the construct crosswalk against the paper, and a per-participant drill-down
+   with each person's three tasks, closing battery and full process trace.
+
+Green means good for the shopper, red means bad for them; the side of the bar
+carries the direction. The hypothesis-direction reading is a separate column in
+the scoreboard, so the two are never mixed.
+
+Everything on tab 3 is descriptive and carries its own n. **No p-value is
+computed anywhere on the page, deliberately** — at N = 15 a difference is a
+picture of fifteen people, not a test. Perceived convenience is asked once at
+the end, so it can only be split by a participant's typical level; the card says
+so when that split is not yet possible.
+
+⚠ **The H1–H9 sentences were reconstructed.** The construct map in this file and
+in `src/lib/study.ts` pins the H-numbers, but the statements were never written
+down. Six were recoverable without ambiguity; **H6, H8 and H9 are inferences**
+and are flagged as such in the interface. They live in
+`src/lib/dashboard/hypotheses.ts` — edit the `statement` strings and both tabs
+follow.
+
+The dashboard reads `./responses` in a server component; nothing
+participant-facing links to it and no JSON endpoint was added. Under `next dev`
+it re-reads the folder on every request, so a reload after a submit is enough. A
+production `next build` prerenders it, so rebuild to refresh there. **If you are
+serving the study over an ngrok tunnel, `/dashboard` is reachable on that tunnel
+too** — it is only unlisted, not protected.
+
+## Running it
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run typecheck
+npm run build      # production build
+npm start          # serve the build (keeps /api/responses working)
+STATIC_EXPORT=1 npm run build   # file-only export to ./out — no submit endpoint
+```
+
+## Honest limits
+
+- This is a vignette. Nothing is bought and no payment is taken, at any level.
+  L4 shows a clearly simulated completed order so that the L3-versus-L4 contrast
+  is about authority rather than wording — but it is still simulated.
+- Catalogue claims, prices and sellers are stimuli, not live offers.
+- Six listings per tier. The pool is small enough to keep the ranking stable and
+  the top-four set comparable across levels.
+- Involvement is manipulated by category and verified by the short PII check.
+  If the tiers do not separate on those items, the manipulation failed and
+  nothing downstream can be interpreted.
+- Because the agency level is self-selected rather than randomised, a level
+  difference in trust or perceived control is an association, not a causal
+  effect: the kind of person who reaches for L4 may differ from the kind who
+  reaches for L1. What *is* within-subjects, and so defensible, is the movement
+  of a given participant's chosen level across the three involvement tiers.
+- With 15 participants the analysis is descriptive. 45 task observations can
+  show whether chosen level tracks involvement; they cannot support a
+  four-level factorial test.
+
+Full design rationale: `research/ai-choice-research-memo.md` and the slide deck.
